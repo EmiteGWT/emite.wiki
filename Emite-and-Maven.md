@@ -6,3 +6,7 @@ One of the testing libraries used with emite is not installed on the maven repos
 
 Run eclipse maven goal to generate an appropiate eclipse project:
 `mvn eclipse:eclipse`
+
+After generating the project, some errors in the project may be shown. Here's some info about them (and how to remove it): [[http://blog.inventivesoftware.com.au/2010/03/project-xxx-does-not-have-any-gwt-sdks.html]]
+
+One solution is to lower the severity in eclipse: `Window => Preferences => Google => Errors/Warnings => Project structure and SDKs => Missing SDK => Warning`
