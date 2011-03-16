@@ -7,3 +7,5 @@ Emite is a xmpp client library written in java and ready to use in browser envir
 Take a look to the wiki pages to see the documentation.
 
 We have a vague roadmap to work towards a 1.0 release: [[Roadmap]]
+
+We are moving to maven: [[Emite and Maven]]
