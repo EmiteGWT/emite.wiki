@@ -62,7 +62,7 @@ Xmpp communications are xml intensive. IPacket is a interface to query a xml res
 
 ```java
   XmppSession session = ginjector.getXmppSession();
-  session.login(XmppURI.uri("me@domain", "myPassword");
+  session.login(XmppURI.uri("me@domain"), "myPassword");
   Message message = new Message("send this");
   session.send(message);
 ```
