@@ -1,5 +1,3 @@
-**We just moved from http://code.google.com/p/emite/**
-
 _This wiki is a work in progress_
 
 ## Emite modules
